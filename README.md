@@ -1,24 +1,22 @@
-# Canadian bank credit risk
-**How much reported revenue did five banks set aside for credit losses?**  
-FY2024–FY2025 · Python + SQLite · [Results](results.md) · [Source register](SOURCES.md)
+# Canadian Bank Credit Risk
 
-![Provision expense as a share of revenue across five Canadian banks](comparison.svg)
+**Status: Planned independent project.** This branch is reserved for my own implementation. An earlier AI-generated demonstration was removed and is not part of my portfolio.
 
-Across the five banks, provision expense rose **C$2.24 billion**. RBC accounted for just over half of that increase. BMO was the only bank to report lower provisions in dollars.
+## Proposed scope
 
-**Why the denominator matters.** TD's provisions rose C$253 million while its provision-to-revenue ratio fell 78 basis points. Reported revenue grew faster, helped by a gain on the Schwab sale. A lower ratio alone cannot establish better credit quality.
+Compare credit quality, profitability and capital resilience across major Canadian banks using publicly available financial disclosures.
 
-## Reproduce the table
-Run from the repository root with Python 3.10+ and SQLite 3.25+. No packages or API keys required.
+Planned deliverables include a documented dataset, comparable credit metrics, scenario analysis and a research memo. Excel and Python are intended tools.
 
-```sh
-python compare.py
-python -m unittest
-```
+All assumptions, data definitions and limitations will be documented as the project develops. No investment or lending recommendation is implied.
 
-[Ten observations](disclosures.csv) → [validation](compare.py) → [SQL window functions](compare.sql) → [results](results.md). The chart is a snapshot of the table. Tests check totals, directions, duplicate keys, missing periods and the saved results.
+[Professional portfolio](https://hot-bagpipe-26b.notion.site/Oluwatobi-Adegbola-Finance-Economics-Portfolio-431bcbe3ae708168b496de9cc989f658?pvs=74)
 
-## Reading the numbers
-PCL is provision for credit losses. The denominator here is consolidated reported revenue. This measure captures the size of a period expense relative to revenue. It differs from provisions divided by average loans, a default probability or a regulatory capital ratio. Comparing different loan mixes, one-time gains and geographic exposures requires further work.
+## Publication checklist
 
-Independent educational analysis · Oluwatobi Adegbola · [Portfolio](https://github.com/Tobade-Star)
+- [ ] Define the research question and scope.
+- [ ] Record data provenance and usage rights.
+- [ ] Document assumptions, validation and limitations.
+- [ ] Publish my analysis and instructions for reproducing it.
+
+[Back to my profile](https://github.com/Tobade-Star)
