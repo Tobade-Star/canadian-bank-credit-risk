@@ -1,7 +1,6 @@
 # Canadian Bank Credit Risk
 
-**Status: Planned independent project.** This branch is reserved for my own implementation. An earlier AI-generated demonstration was removed and is not part of my portfolio.
-
+**Status: Planned independent project.** 
 ## Proposed scope
 
 Compare credit quality, profitability and capital resilience across major Canadian banks using publicly available financial disclosures.
